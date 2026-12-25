@@ -38,7 +38,7 @@ class TestLLM:
 
 
 data: list[str] = [
-    "кот спит на диване",
+    "кот спит на окне",
     "кот ест рыбу",
     "кот играет с мячом",
     "кот спит на окне",
@@ -55,7 +55,7 @@ if __name__ == "__main__":
 
     test_llm_model.train(data)
 
-    test_word: str = "кот"
+    test_word: str = "на"
     prediction_word: str = test_llm_model.predict_next_word(test_word)
 
     print(f"Входное слово: '{test_word}'")
